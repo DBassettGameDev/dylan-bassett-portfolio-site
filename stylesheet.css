@@ -192,10 +192,36 @@ main > section {
   padding: 24px 20px 4px;
 }
 
-.project-card p {
-  padding-left: 20;
-  padding-right: 20;
+.project-details {
+  width: 100%;
+  max-width: 70ch;
+  margin: 0 auto;
+  padding: 0 0 20px;
   text-align: left;
+}
+
+.project-detail {
+  padding: 12px 0;
+}
+
+.project-detail:first-child {
+  padding-top: 0;
+}
+
+.project-detail + .project-detail {
+  border-top: 5px solid color-mix(in srgb, var(--main-color) 35%, transparent);
+}
+
+.project-details dt {
+  font-family: var(--heading-font);
+  font-size: 13px;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  color: var(--accent-color);
+}
+
+.project-details dd {
+  margin: 0;
 }
 
 .project-image {
@@ -205,8 +231,6 @@ main > section {
 .card-a {
   background: linear-gradient(to top, var(--hero-color) 0%, var(--content-bg-color) 100%);
 }
-
-/* card-b style was removed, it was originally an alternate style for the project cards. May revist, leaving this here as a reminder */
 
 /* ---------- Contact ---------- */
 
