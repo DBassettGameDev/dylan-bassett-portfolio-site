@@ -5,8 +5,11 @@ This is my single-page portfolio website. I'm a game developer and Games and Int
 ## Images
 
 `BI_Logo_2025-(1).avif`: Bassett Interactive logo, used in the header and as the browser tab icon
+
 `cf_logo_2.jpg`: Chicken Feet project image
+
 `bn_logo_2.jpg`: Below Nowhere project image
+
 `br_logo_2.jpg`: Blood Rifleman project image
 
 Images are logos and game capsule art from my games, published under Bassett Interactive. Each project image links to that game's Steam page.
